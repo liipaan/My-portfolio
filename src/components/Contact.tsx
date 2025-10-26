@@ -107,7 +107,7 @@ const Contact = () => {
                   className="w-full bg-primary hover:bg-primary/90 text-primary-foreground glow-effect"
                   disabled={isSubmitting}
                 >
-                  {isSubmitting ? "Diraya..." : "Dir Fariin"}
+                  {isSubmitting ? "Send..." : "Send Me"}
                   <Send className="ml-2" size={18} />
                 </Button>
               </form>
